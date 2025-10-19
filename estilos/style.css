@@ -1,0 +1,150 @@
+@charset "UTF-8";
+/* cores 
+#c5ebd6
+#83e1ad
+#3ddc84
+#2fa866
+#1a5c37
+#063d1e
+*/
+@font-face{
+    font-family: 'Android';
+    src: url('../fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+}
+* {
+    margin: 0px;
+    padding: 0px;
+}
+:root{
+    
+    --cor-1: #c5ebd6;
+    --cor-2: #83e1ad;
+    --cor-3: #3ddc84;
+    --cor-4: #2fa866;
+    --cor-5: #1a5c37;
+    --cor-6: #063d1e;
+    --fonte-padrao: 'Arial', "verdana", "helvetica", sans-serif;
+    --fonte-android: 'Android', 'cursive';
+}
+img {
+    width: 100%;
+
+}
+p {
+    margin-top: 10px;
+    margin-bottom: 0px;
+    line-height: 1.5em;
+    font-size: 18px;
+    text-align: justify;
+    text-indent: 30px;
+
+}
+body {
+  background-color: var(--cor-1);
+    font-family: var(--fonte-padrao);
+}
+header {
+    background-image:linear-gradient(to bottom, var(--cor-4), var(--cor-5));
+    min-width: 150px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 0px;
+}
+header >  h1 {
+    color: #fff;
+    padding-bottom: 20px;
+    text-shadow: rgba(0, 0, 0, 0.459) 1px 1px 2px;
+    font-family: var(--fonte-android);
+}
+header > p {
+    color: #ffffff;
+    text-align: center;
+    text-indent: 0px;
+    padding-top: 10px;
+    font-family: var(--fonte-padrao);
+
+}
+nav {
+    background-color: var(--cor-5);
+    text-shadow: rgba(2, 2, 2, 0.452) 0px 4px 5px;
+    color: #ffffff;
+}
+nav > ul > link {
+    color: #ffffff;
+    text-decoration: none;
+}
+nav > link:hover {
+    background-color: var(--cor-3);
+    color: #ffffff;
+    padding: 0px;
+    border-radius: 0px;
+}
+
+main    {
+    background-color:#ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 300px;
+    max-width: 800px;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: rgba(0, 0, 0, 0.404) 0px 0px 10px;
+
+}
+
+main > article > img.pequena {
+    width: 50%;
+    display: block;
+    margin:  auto;
+}
+main > article > h2 {
+    color: var(--cor-4);
+    background-image: linear-gradient(to right, var(--cor-1), transparent);
+}
+main > h2 {
+    color: var(--cor-5);
+    font-family: var(--fonte-android);
+}
+div.video {
+    background-color: #c5ebd6;
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    padding-bottom: 55%;
+    position: relative;
+    border-radius: 3px 3px 10px 10px;
+
+}
+div.video iframe {
+    position: absolute;
+    top:5%;
+    left: 5%;
+    width:90%;
+    height:90%;
+}
+aside {
+    background-color: var(--cor-2);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: rgba(0, 0, 0, 0.404) 0px 0px 10px;
+}
+aside > h2 {
+    background-color: var(--cor-5);
+    color: #ffffff;
+    padding: 10px;
+    margin: -10px -10px 10px -10px;
+    border-radius: 10px 10px 0px 0px;
+    text-align: center;
+}
+aside > ul {
+    list-style-position: inside;
+    columns: 2;
+}
+footer p {
+    background-color: var(--cor-6);
+    color: #ffffff;
+    font-family: var(--fonte-padrao);
+    text-align: center;
+}
